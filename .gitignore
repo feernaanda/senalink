@@ -25,7 +25,7 @@ htmlcov/
 
 # External research repositories
 research/*
-research/.gitkeep
+!research/.gitkeep
 
 # Machine learning models
 *.h5
