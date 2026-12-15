@@ -3,10 +3,19 @@
 .venv/
 venv/
 
-# Python generated files
+# Python cache and compiled files
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+
+# Python testing and analysis
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
 
 # Environment variables
 .env
@@ -14,7 +23,8 @@ __pycache__/
 !.env.example
 
 # External research repositories
-research/
+research/*
+!research/.gitkeep
 
 # Machine learning models
 *.h5
@@ -22,6 +32,8 @@ research/
 *.onnx
 *.pt
 *.pth
+*.pkl
+*.joblib
 
 # JavaScript dependencies
 node_modules/
