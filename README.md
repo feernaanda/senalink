@@ -3,8 +3,8 @@
 
 ## Overview
 
-SeñaLink is a web application designed to support the
-recognition and learning of Colombian Sign Language (LSC)
+SeñaLink is a web application designed to support
+Colombian Sign Language (LSC) recognition and learning
 through artificial intelligence and computer vision.
 
 ## Objective
@@ -15,34 +15,42 @@ and language learning.
 
 ## Planned Features
 
-- Real-time sign recognition
-- Sign language dictionary
-- Interactive learning activities
-- Recognition history
-- User authentication
-- Administration dashboard
+- Real-time sign recognition.
+- Individual word recognition.
+- Alphabet recognition.
+- Colombian Sign Language dictionary.
+- Interactive learning activities.
+- Recognition confidence scores.
+- User authentication.
+- Recognition history.
+- Administration dashboard.
 
 ## Proposed Tech Stack
 
-### Frontend
-- React
-- Tailwind CSS
+| Layer | Technologies |
+| --- | --- |
+| Frontend | React, Tailwind CSS |
+| Backend | Node.js, Express |
+| AI Service | Python, FastAPI |
+| Computer Vision | MediaPipe |
+| Database | PostgreSQL |
+| Version Control | Git, GitHub |
 
-### Backend
-- Node.js
-- Express
+## Project Structure
 
-### Artificial Intelligence
-- Python
-- FastAPI
-- MediaPipe
+- `docs/`: Project documentation.
+- `experiments/`: AI experiments and prototypes.
+- `research/`: External repositories and research resources.
 
-### Database
-- PostgreSQL
+## Project Roadmap
 
-### Version Control
-- Git
-- GitHub
+- [ ] Research and technical feasibility
+- [ ] Requirements analysis
+- [ ] System design
+- [ ] Web application development
+- [ ] Artificial intelligence integration
+- [ ] Testing and validation
+- [ ] Deployment and documentation
 
 ## Project Status
 
