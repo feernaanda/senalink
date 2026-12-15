@@ -1,0 +1,38 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# External research repositories
+research/
+
+# Machine learning models
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+
+# JavaScript dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
